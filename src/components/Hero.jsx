@@ -146,13 +146,6 @@ export default function Hero({ onOpenResume }) {
                   </div>
                 </div>
 
-                {/* Profile Replacement Helper Tooltip */}
-                <div className="mt-3 text-center">
-                  <span className="text-[11px] text-slate-400 font-mono inline-block bg-slate-950/60 px-2.5 py-1 rounded border border-slate-800/60">
-                    File: <code className="text-emerald-400">profile-placeholder.jpg</code>
-                  </span>
-                </div>
-
               </div>
             </div>
           </div>
